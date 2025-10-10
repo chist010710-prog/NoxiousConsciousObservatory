@@ -16,4 +16,4 @@ else:
     discount_cost =0
 
 final_price = price * (1-discount_cost)
-print(f"Стоимость со скидкой: {final_price} руб.")
+print(f"Стоимость со скидкой: {final_price} ")
