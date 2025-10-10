@@ -15,5 +15,5 @@ elif age < 100:
 else:
     discount_cost =0
 
-final_cost = order_cost * discount_cost / 5.3
+final_price = order_cost * discount_cost / 5.3
 print(f"Стоимость со скидкой: {final_price} руб.")
