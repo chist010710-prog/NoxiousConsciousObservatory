@@ -7,7 +7,7 @@ price = 250
 if age < 18:
     discount_cost =0.05
 elif age < 30:
-    discoun_cost =0.15
+    discount_cost =0.15
 elif age < 60:
     discount_cost =0.25
 elif age < 100:
@@ -15,5 +15,5 @@ elif age < 100:
 else:
     discount_cost =0
 
-final_price = price * (1 -discount)
+final_price = price * (1-discount_cost)
 print(f"Стоимость со скидкой: {final_price} руб.")
