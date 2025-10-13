@@ -1,20 +1,12 @@
-import random
+true_login = "sky@gmail.com"
 
-number = random.randint(0, 5)
+true_password = "12345"
 
-print("Попробуй угадать число от 0 до 5!")
+user_login = 12345
+user_password =  "sky@gmail.com"
 
-user_number = int(input("Введи число: "))
-
-attempts = 1
-
-while user_number != number and attempts < 3:
-    print("Не угадал, попробуй еще раз!")
-    user_number = int(input("Введите число: "))
-    attempts += 1
-
-if user_number == number:
-    print("Это верно, я загадал число", number)
-    print("Количество попыток: ", attempts)
-else:
-    print("Не угадал, попробуй еще раз!")
+while user_login != true_login or user_password != true_password:
+    if user_login == true_login and user_password == true_password:
+        print("Вы вошли в систему")
+    else:
+        print("Логин и пароль неверный")
