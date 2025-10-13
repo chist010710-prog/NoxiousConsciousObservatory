@@ -10,3 +10,4 @@ while user_login != true_login or user_password != true_password:
         print("Вы вошли в систему")
     else:
         print("Логин и пароль неверный")
+        break
